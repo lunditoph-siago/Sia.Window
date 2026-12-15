@@ -11,7 +11,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Sia" Version="2.1.5" />
+    <PackageReference Include="Sia" Version="2.1.7" />
     <ProjectReference Include="..\Sia.Input\Sia.Input.csproj" />
     <ProjectReference Include="..\Sia.Window\Sia.Window.csproj" />
   </ItemGroup>
