@@ -16,7 +16,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Sia.GLFW\Sia.GLFW.csproj" />
-    <ProjectReference Include="..\Sia.GLFW.Native\Sia.GLFW.Native.csproj" />
+    <ProjectReference Include="..\Sia.GLFW.Native\Sia.GLFW.Native.csproj" ReferenceOutputAssembly="false" />
   </ItemGroup>
 
 </Project>

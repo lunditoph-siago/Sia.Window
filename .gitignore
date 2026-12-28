@@ -21,7 +21,6 @@ bld/
 msbuild.log
 msbuild.err
 msbuild.wrn
-Sia.GLFW.Native/runtimes/
 
 # IDE and user files
 .vs/
